@@ -1,0 +1,32 @@
+{
+  "showDialog": true,
+  "force_update": false,
+
+  "appName": "ꜰɪɢʜᴛᴇʀ x 🤍",
+  "title": "Bk Bhaskar",
+  "by_prefix": "By ",
+  "modder_tag": "@bkbhaskarapk",
+  "description": "We've added new features and fixed bugs. Update now for the best experience! now 😊",
+  "version": "2027.9.9.1",
+  "versionCode": 9999,
+  "updateUrl": "https://t.me/SagarTech99",
+  "badgeText": "Update Available",
+  "whatsNewTitle": "What's New",
+  "whatsNewItems": "New Latest Version'Bug fixes'Performance improvements",
+  "btnLaterText": "Exit",
+  "btnUpdateText": "UPDATE NOW",
+
+  "btn_cancel_text": "CANCEL",
+  "btn_join_text": "JOIN",
+  "msg_link_error": "Link not available.",
+
+  "telegram": "https://t.me/SagarTech99",
+  "telegram_label": "Join Telegram",
+  "whatsapp": "https://chat.whatsapp.com/your_group_link",
+  "whatsapp_label": "Join Whatsapp",
+  "instagram": "https://instagram.com/your_username",
+  "instagram_label": "Join Instagram",
+  "youtube": "https://youtube.com/@SagarTech99",
+  "youtube_label": "Join Youtube",
+  "smartlink": "https://araplhn.org/4/bdccf6d7ed87cac6248244ae93fca40b"
+}
