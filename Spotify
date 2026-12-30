@@ -1,6 +1,6 @@
 {
   "showDialog": true,
-  "force_update": false,
+  "force_update": true,
 
   "appName": "Spotify",
   "title": "Bk Bhaskar",
