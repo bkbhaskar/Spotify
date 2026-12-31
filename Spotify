@@ -1,6 +1,6 @@
 {
-  "showDialog": false,
-  "force_update": true,
+  "showDialog": true,
+  "force_update": false,
 
   "appName": "Spotify",
   "title": "Bk Bhaskar",
@@ -22,11 +22,11 @@
 
   "telegram": "https://t.me/+jkdX5sdsR1ZhZThl",
   "telegram_label": "Join Telegram",
-  "whatsapp": "https://chat.whatsapp.com/your_group_link",
+  "whatsapp": "https://whatsapp.com/channel/0029Vb8Z5yNId7nHHmAeAZ0B",
   "whatsapp_label": "Join Whatsapp",
-  "instagram": "https://instagram.com/your_username",
+  "instagram": "https://www.instagram.com/bk_tips_and_tricks",
   "instagram_label": "Join Instagram",
-  "youtube": "https://youtube.com/@SagarTech99",
-  "youtube_label": "Join Youtube",
+  "youtube": "https://youtube.com/@bhaskar_tips_and_tricks?si=WhHXmmNjlYMUb-TZ",
+  "youtube_label": "Subscribe Youtube",
   "smartlink": ""
 }
